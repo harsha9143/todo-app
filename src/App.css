@@ -1,0 +1,28 @@
+input {
+  width: 100%;
+}
+
+.heading {
+  margin: 20px;
+}
+
+.todo-date,
+.todo-item {
+  text-align: left;
+}
+
+.items-container {
+  margin: 10px;
+}
+
+button {
+  min-width: 80px;
+}
+
+.items-row {
+  margin: 10px;
+}
+
+center {
+  padding: 10px 200px;
+}
